@@ -1,0 +1,83 @@
+C:\Users\lopez\OneDrive\Escritorio\PROYECTOS VISUAL STUDIO\Conexion_MySQL_PRACTICA1\Conexion_MySQL_PRACTICA1\bin\Debug\net8.0-windows\Conexion_MySQL_PRACTICA1.exe
+C:\Users\lopez\OneDrive\Escritorio\PROYECTOS VISUAL STUDIO\Conexion_MySQL_PRACTICA1\Conexion_MySQL_PRACTICA1\bin\Debug\net8.0-windows\Conexion_MySQL_PRACTICA1.deps.json
+C:\Users\lopez\OneDrive\Escritorio\PROYECTOS VISUAL STUDIO\Conexion_MySQL_PRACTICA1\Conexion_MySQL_PRACTICA1\bin\Debug\net8.0-windows\Conexion_MySQL_PRACTICA1.runtimeconfig.json
+C:\Users\lopez\OneDrive\Escritorio\PROYECTOS VISUAL STUDIO\Conexion_MySQL_PRACTICA1\Conexion_MySQL_PRACTICA1\bin\Debug\net8.0-windows\Conexion_MySQL_PRACTICA1.dll
+C:\Users\lopez\OneDrive\Escritorio\PROYECTOS VISUAL STUDIO\Conexion_MySQL_PRACTICA1\Conexion_MySQL_PRACTICA1\bin\Debug\net8.0-windows\Conexion_MySQL_PRACTICA1.pdb
+C:\Users\lopez\OneDrive\Escritorio\PROYECTOS VISUAL STUDIO\Conexion_MySQL_PRACTICA1\Conexion_MySQL_PRACTICA1\obj\Debug\net8.0-windows\Conexion_MySQL_PRACTICA1.Form1.resources
+C:\Users\lopez\OneDrive\Escritorio\PROYECTOS VISUAL STUDIO\Conexion_MySQL_PRACTICA1\Conexion_MySQL_PRACTICA1\obj\Debug\net8.0-windows\Conexion_MySQL_PRACTICA1.csproj.GenerateResource.cache
+C:\Users\lopez\OneDrive\Escritorio\PROYECTOS VISUAL STUDIO\Conexion_MySQL_PRACTICA1\Conexion_MySQL_PRACTICA1\obj\Debug\net8.0-windows\Conexion_MySQL_PRACTICA1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\lopez\OneDrive\Escritorio\PROYECTOS VISUAL STUDIO\Conexion_MySQL_PRACTICA1\Conexion_MySQL_PRACTICA1\obj\Debug\net8.0-windows\Conexion_MySQL_PRACTICA1.AssemblyInfoInputs.cache
+C:\Users\lopez\OneDrive\Escritorio\PROYECTOS VISUAL STUDIO\Conexion_MySQL_PRACTICA1\Conexion_MySQL_PRACTICA1\obj\Debug\net8.0-windows\Conexion_MySQL_PRACTICA1.AssemblyInfo.cs
+C:\Users\lopez\OneDrive\Escritorio\PROYECTOS VISUAL STUDIO\Conexion_MySQL_PRACTICA1\Conexion_MySQL_PRACTICA1\obj\Debug\net8.0-windows\Conexion_MySQL_PRACTICA1.csproj.CoreCompileInputs.cache
+C:\Users\lopez\OneDrive\Escritorio\PROYECTOS VISUAL STUDIO\Conexion_MySQL_PRACTICA1\Conexion_MySQL_PRACTICA1\obj\Debug\net8.0-windows\Conexion_MySQL_PRACTICA1.sourcelink.json
+C:\Users\lopez\OneDrive\Escritorio\PROYECTOS VISUAL STUDIO\Conexion_MySQL_PRACTICA1\Conexion_MySQL_PRACTICA1\obj\Debug\net8.0-windows\Conexion_MySQL_PRACTICA1.dll
+C:\Users\lopez\OneDrive\Escritorio\PROYECTOS VISUAL STUDIO\Conexion_MySQL_PRACTICA1\Conexion_MySQL_PRACTICA1\obj\Debug\net8.0-windows\refint\Conexion_MySQL_PRACTICA1.dll
+C:\Users\lopez\OneDrive\Escritorio\PROYECTOS VISUAL STUDIO\Conexion_MySQL_PRACTICA1\Conexion_MySQL_PRACTICA1\obj\Debug\net8.0-windows\Conexion_MySQL_PRACTICA1.pdb
+C:\Users\lopez\OneDrive\Escritorio\PROYECTOS VISUAL STUDIO\Conexion_MySQL_PRACTICA1\Conexion_MySQL_PRACTICA1\obj\Debug\net8.0-windows\Conexion_MySQL_PRACTICA1.genruntimeconfig.cache
+C:\Users\lopez\OneDrive\Escritorio\PROYECTOS VISUAL STUDIO\Conexion_MySQL_PRACTICA1\Conexion_MySQL_PRACTICA1\obj\Debug\net8.0-windows\ref\Conexion_MySQL_PRACTICA1.dll
+C:\Users\abeor\Desktop\OneDrive\Documentos\01TECNOLOGICO\TOPICOS AVANZADAS\SPRINT 4\clone\conexion-bases-de-datos-equipo_naaa\Conexion_MySQL_PRACTICA1\bin\Debug\net8.0-windows\Conexion_MySQL_PRACTICA1.exe
+C:\Users\abeor\Desktop\OneDrive\Documentos\01TECNOLOGICO\TOPICOS AVANZADAS\SPRINT 4\clone\conexion-bases-de-datos-equipo_naaa\Conexion_MySQL_PRACTICA1\bin\Debug\net8.0-windows\Conexion_MySQL_PRACTICA1.deps.json
+C:\Users\abeor\Desktop\OneDrive\Documentos\01TECNOLOGICO\TOPICOS AVANZADAS\SPRINT 4\clone\conexion-bases-de-datos-equipo_naaa\Conexion_MySQL_PRACTICA1\bin\Debug\net8.0-windows\Conexion_MySQL_PRACTICA1.runtimeconfig.json
+C:\Users\abeor\Desktop\OneDrive\Documentos\01TECNOLOGICO\TOPICOS AVANZADAS\SPRINT 4\clone\conexion-bases-de-datos-equipo_naaa\Conexion_MySQL_PRACTICA1\bin\Debug\net8.0-windows\Conexion_MySQL_PRACTICA1.dll
+C:\Users\abeor\Desktop\OneDrive\Documentos\01TECNOLOGICO\TOPICOS AVANZADAS\SPRINT 4\clone\conexion-bases-de-datos-equipo_naaa\Conexion_MySQL_PRACTICA1\bin\Debug\net8.0-windows\Conexion_MySQL_PRACTICA1.pdb
+C:\Users\abeor\Desktop\OneDrive\Documentos\01TECNOLOGICO\TOPICOS AVANZADAS\SPRINT 4\clone\conexion-bases-de-datos-equipo_naaa\Conexion_MySQL_PRACTICA1\bin\Debug\net8.0-windows\BouncyCastle.Cryptography.dll
+C:\Users\abeor\Desktop\OneDrive\Documentos\01TECNOLOGICO\TOPICOS AVANZADAS\SPRINT 4\clone\conexion-bases-de-datos-equipo_naaa\Conexion_MySQL_PRACTICA1\bin\Debug\net8.0-windows\Google.Protobuf.dll
+C:\Users\abeor\Desktop\OneDrive\Documentos\01TECNOLOGICO\TOPICOS AVANZADAS\SPRINT 4\clone\conexion-bases-de-datos-equipo_naaa\Conexion_MySQL_PRACTICA1\bin\Debug\net8.0-windows\K4os.Compression.LZ4.dll
+C:\Users\abeor\Desktop\OneDrive\Documentos\01TECNOLOGICO\TOPICOS AVANZADAS\SPRINT 4\clone\conexion-bases-de-datos-equipo_naaa\Conexion_MySQL_PRACTICA1\bin\Debug\net8.0-windows\K4os.Compression.LZ4.Streams.dll
+C:\Users\abeor\Desktop\OneDrive\Documentos\01TECNOLOGICO\TOPICOS AVANZADAS\SPRINT 4\clone\conexion-bases-de-datos-equipo_naaa\Conexion_MySQL_PRACTICA1\bin\Debug\net8.0-windows\K4os.Hash.xxHash.dll
+C:\Users\abeor\Desktop\OneDrive\Documentos\01TECNOLOGICO\TOPICOS AVANZADAS\SPRINT 4\clone\conexion-bases-de-datos-equipo_naaa\Conexion_MySQL_PRACTICA1\bin\Debug\net8.0-windows\MySql.Data.dll
+C:\Users\abeor\Desktop\OneDrive\Documentos\01TECNOLOGICO\TOPICOS AVANZADAS\SPRINT 4\clone\conexion-bases-de-datos-equipo_naaa\Conexion_MySQL_PRACTICA1\bin\Debug\net8.0-windows\System.IO.Pipelines.dll
+C:\Users\abeor\Desktop\OneDrive\Documentos\01TECNOLOGICO\TOPICOS AVANZADAS\SPRINT 4\clone\conexion-bases-de-datos-equipo_naaa\Conexion_MySQL_PRACTICA1\bin\Debug\net8.0-windows\System.Text.Encodings.Web.dll
+C:\Users\abeor\Desktop\OneDrive\Documentos\01TECNOLOGICO\TOPICOS AVANZADAS\SPRINT 4\clone\conexion-bases-de-datos-equipo_naaa\Conexion_MySQL_PRACTICA1\bin\Debug\net8.0-windows\System.Text.Json.dll
+C:\Users\abeor\Desktop\OneDrive\Documentos\01TECNOLOGICO\TOPICOS AVANZADAS\SPRINT 4\clone\conexion-bases-de-datos-equipo_naaa\Conexion_MySQL_PRACTICA1\bin\Debug\net8.0-windows\ZstdSharp.dll
+C:\Users\abeor\Desktop\OneDrive\Documentos\01TECNOLOGICO\TOPICOS AVANZADAS\SPRINT 4\clone\conexion-bases-de-datos-equipo_naaa\Conexion_MySQL_PRACTICA1\bin\Debug\net8.0-windows\runtimes\win-x64\native\comerr64.dll
+C:\Users\abeor\Desktop\OneDrive\Documentos\01TECNOLOGICO\TOPICOS AVANZADAS\SPRINT 4\clone\conexion-bases-de-datos-equipo_naaa\Conexion_MySQL_PRACTICA1\bin\Debug\net8.0-windows\runtimes\win-x64\native\gssapi64.dll
+C:\Users\abeor\Desktop\OneDrive\Documentos\01TECNOLOGICO\TOPICOS AVANZADAS\SPRINT 4\clone\conexion-bases-de-datos-equipo_naaa\Conexion_MySQL_PRACTICA1\bin\Debug\net8.0-windows\runtimes\win-x64\native\k5sprt64.dll
+C:\Users\abeor\Desktop\OneDrive\Documentos\01TECNOLOGICO\TOPICOS AVANZADAS\SPRINT 4\clone\conexion-bases-de-datos-equipo_naaa\Conexion_MySQL_PRACTICA1\bin\Debug\net8.0-windows\runtimes\win-x64\native\krb5_64.dll
+C:\Users\abeor\Desktop\OneDrive\Documentos\01TECNOLOGICO\TOPICOS AVANZADAS\SPRINT 4\clone\conexion-bases-de-datos-equipo_naaa\Conexion_MySQL_PRACTICA1\bin\Debug\net8.0-windows\runtimes\win-x64\native\krbcc64.dll
+C:\Users\abeor\Desktop\OneDrive\Documentos\01TECNOLOGICO\TOPICOS AVANZADAS\SPRINT 4\clone\conexion-bases-de-datos-equipo_naaa\Conexion_MySQL_PRACTICA1\bin\Debug\net8.0-windows\runtimes\browser\lib\net8.0\System.Text.Encodings.Web.dll
+C:\Users\abeor\Desktop\OneDrive\Documentos\01TECNOLOGICO\TOPICOS AVANZADAS\SPRINT 4\clone\conexion-bases-de-datos-equipo_naaa\Conexion_MySQL_PRACTICA1\obj\Debug\net8.0-windows\Conexion_MySQL_PRACTICA1.csproj.AssemblyReference.cache
+C:\Users\abeor\Desktop\OneDrive\Documentos\01TECNOLOGICO\TOPICOS AVANZADAS\SPRINT 4\clone\conexion-bases-de-datos-equipo_naaa\Conexion_MySQL_PRACTICA1\obj\Debug\net8.0-windows\Conexion_MySQL_PRACTICA1.Conexion_BaseDatos.resources
+C:\Users\abeor\Desktop\OneDrive\Documentos\01TECNOLOGICO\TOPICOS AVANZADAS\SPRINT 4\clone\conexion-bases-de-datos-equipo_naaa\Conexion_MySQL_PRACTICA1\obj\Debug\net8.0-windows\Conexion_MySQL_PRACTICA1.csproj.GenerateResource.cache
+C:\Users\abeor\Desktop\OneDrive\Documentos\01TECNOLOGICO\TOPICOS AVANZADAS\SPRINT 4\clone\conexion-bases-de-datos-equipo_naaa\Conexion_MySQL_PRACTICA1\obj\Debug\net8.0-windows\Conexion_MySQL_PRACTICA1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\abeor\Desktop\OneDrive\Documentos\01TECNOLOGICO\TOPICOS AVANZADAS\SPRINT 4\clone\conexion-bases-de-datos-equipo_naaa\Conexion_MySQL_PRACTICA1\obj\Debug\net8.0-windows\Conexion_MySQL_PRACTICA1.AssemblyInfoInputs.cache
+C:\Users\abeor\Desktop\OneDrive\Documentos\01TECNOLOGICO\TOPICOS AVANZADAS\SPRINT 4\clone\conexion-bases-de-datos-equipo_naaa\Conexion_MySQL_PRACTICA1\obj\Debug\net8.0-windows\Conexion_MySQL_PRACTICA1.AssemblyInfo.cs
+C:\Users\abeor\Desktop\OneDrive\Documentos\01TECNOLOGICO\TOPICOS AVANZADAS\SPRINT 4\clone\conexion-bases-de-datos-equipo_naaa\Conexion_MySQL_PRACTICA1\obj\Debug\net8.0-windows\Conexion_MySQL_PRACTICA1.csproj.CoreCompileInputs.cache
+C:\Users\abeor\Desktop\OneDrive\Documentos\01TECNOLOGICO\TOPICOS AVANZADAS\SPRINT 4\clone\conexion-bases-de-datos-equipo_naaa\Conexion_MySQL_PRACTICA1\obj\Debug\net8.0-windows\Conexion_MySQL_PRACTICA1.sourcelink.json
+C:\Users\abeor\Desktop\OneDrive\Documentos\01TECNOLOGICO\TOPICOS AVANZADAS\SPRINT 4\clone\conexion-bases-de-datos-equipo_naaa\Conexion_MySQL_PRACTICA1\obj\Debug\net8.0-windows\Conexion.F47A295B.Up2Date
+C:\Users\abeor\Desktop\OneDrive\Documentos\01TECNOLOGICO\TOPICOS AVANZADAS\SPRINT 4\clone\conexion-bases-de-datos-equipo_naaa\Conexion_MySQL_PRACTICA1\obj\Debug\net8.0-windows\Conexion_MySQL_PRACTICA1.dll
+C:\Users\abeor\Desktop\OneDrive\Documentos\01TECNOLOGICO\TOPICOS AVANZADAS\SPRINT 4\clone\conexion-bases-de-datos-equipo_naaa\Conexion_MySQL_PRACTICA1\obj\Debug\net8.0-windows\refint\Conexion_MySQL_PRACTICA1.dll
+C:\Users\abeor\Desktop\OneDrive\Documentos\01TECNOLOGICO\TOPICOS AVANZADAS\SPRINT 4\clone\conexion-bases-de-datos-equipo_naaa\Conexion_MySQL_PRACTICA1\obj\Debug\net8.0-windows\Conexion_MySQL_PRACTICA1.pdb
+C:\Users\abeor\Desktop\OneDrive\Documentos\01TECNOLOGICO\TOPICOS AVANZADAS\SPRINT 4\clone\conexion-bases-de-datos-equipo_naaa\Conexion_MySQL_PRACTICA1\obj\Debug\net8.0-windows\Conexion_MySQL_PRACTICA1.genruntimeconfig.cache
+C:\Users\abeor\Desktop\OneDrive\Documentos\01TECNOLOGICO\TOPICOS AVANZADAS\SPRINT 4\clone\conexion-bases-de-datos-equipo_naaa\Conexion_MySQL_PRACTICA1\obj\Debug\net8.0-windows\ref\Conexion_MySQL_PRACTICA1.dll
+C:\Users\acer\Downloads\conexion-bases-de-datos-equipo_naaa-main\conexion-bases-de-datos-equipo_naaa-main\Conexion_MySQL_PRACTICA1\bin\Debug\net8.0-windows\Conexion_MySQL_PRACTICA1.exe
+C:\Users\acer\Downloads\conexion-bases-de-datos-equipo_naaa-main\conexion-bases-de-datos-equipo_naaa-main\Conexion_MySQL_PRACTICA1\bin\Debug\net8.0-windows\Conexion_MySQL_PRACTICA1.deps.json
+C:\Users\acer\Downloads\conexion-bases-de-datos-equipo_naaa-main\conexion-bases-de-datos-equipo_naaa-main\Conexion_MySQL_PRACTICA1\bin\Debug\net8.0-windows\Conexion_MySQL_PRACTICA1.runtimeconfig.json
+C:\Users\acer\Downloads\conexion-bases-de-datos-equipo_naaa-main\conexion-bases-de-datos-equipo_naaa-main\Conexion_MySQL_PRACTICA1\bin\Debug\net8.0-windows\Conexion_MySQL_PRACTICA1.dll
+C:\Users\acer\Downloads\conexion-bases-de-datos-equipo_naaa-main\conexion-bases-de-datos-equipo_naaa-main\Conexion_MySQL_PRACTICA1\bin\Debug\net8.0-windows\Conexion_MySQL_PRACTICA1.pdb
+C:\Users\acer\Downloads\conexion-bases-de-datos-equipo_naaa-main\conexion-bases-de-datos-equipo_naaa-main\Conexion_MySQL_PRACTICA1\bin\Debug\net8.0-windows\BouncyCastle.Cryptography.dll
+C:\Users\acer\Downloads\conexion-bases-de-datos-equipo_naaa-main\conexion-bases-de-datos-equipo_naaa-main\Conexion_MySQL_PRACTICA1\bin\Debug\net8.0-windows\Google.Protobuf.dll
+C:\Users\acer\Downloads\conexion-bases-de-datos-equipo_naaa-main\conexion-bases-de-datos-equipo_naaa-main\Conexion_MySQL_PRACTICA1\bin\Debug\net8.0-windows\K4os.Compression.LZ4.dll
+C:\Users\acer\Downloads\conexion-bases-de-datos-equipo_naaa-main\conexion-bases-de-datos-equipo_naaa-main\Conexion_MySQL_PRACTICA1\bin\Debug\net8.0-windows\K4os.Compression.LZ4.Streams.dll
+C:\Users\acer\Downloads\conexion-bases-de-datos-equipo_naaa-main\conexion-bases-de-datos-equipo_naaa-main\Conexion_MySQL_PRACTICA1\bin\Debug\net8.0-windows\K4os.Hash.xxHash.dll
+C:\Users\acer\Downloads\conexion-bases-de-datos-equipo_naaa-main\conexion-bases-de-datos-equipo_naaa-main\Conexion_MySQL_PRACTICA1\bin\Debug\net8.0-windows\MySql.Data.dll
+C:\Users\acer\Downloads\conexion-bases-de-datos-equipo_naaa-main\conexion-bases-de-datos-equipo_naaa-main\Conexion_MySQL_PRACTICA1\bin\Debug\net8.0-windows\System.IO.Pipelines.dll
+C:\Users\acer\Downloads\conexion-bases-de-datos-equipo_naaa-main\conexion-bases-de-datos-equipo_naaa-main\Conexion_MySQL_PRACTICA1\bin\Debug\net8.0-windows\ZstdSharp.dll
+C:\Users\acer\Downloads\conexion-bases-de-datos-equipo_naaa-main\conexion-bases-de-datos-equipo_naaa-main\Conexion_MySQL_PRACTICA1\bin\Debug\net8.0-windows\runtimes\win-x64\native\comerr64.dll
+C:\Users\acer\Downloads\conexion-bases-de-datos-equipo_naaa-main\conexion-bases-de-datos-equipo_naaa-main\Conexion_MySQL_PRACTICA1\bin\Debug\net8.0-windows\runtimes\win-x64\native\gssapi64.dll
+C:\Users\acer\Downloads\conexion-bases-de-datos-equipo_naaa-main\conexion-bases-de-datos-equipo_naaa-main\Conexion_MySQL_PRACTICA1\bin\Debug\net8.0-windows\runtimes\win-x64\native\k5sprt64.dll
+C:\Users\acer\Downloads\conexion-bases-de-datos-equipo_naaa-main\conexion-bases-de-datos-equipo_naaa-main\Conexion_MySQL_PRACTICA1\bin\Debug\net8.0-windows\runtimes\win-x64\native\krb5_64.dll
+C:\Users\acer\Downloads\conexion-bases-de-datos-equipo_naaa-main\conexion-bases-de-datos-equipo_naaa-main\Conexion_MySQL_PRACTICA1\bin\Debug\net8.0-windows\runtimes\win-x64\native\krbcc64.dll
+C:\Users\acer\Downloads\conexion-bases-de-datos-equipo_naaa-main\conexion-bases-de-datos-equipo_naaa-main\Conexion_MySQL_PRACTICA1\obj\Debug\net8.0-windows\Conexion_MySQL_PRACTICA1.csproj.AssemblyReference.cache
+C:\Users\acer\Downloads\conexion-bases-de-datos-equipo_naaa-main\conexion-bases-de-datos-equipo_naaa-main\Conexion_MySQL_PRACTICA1\obj\Debug\net8.0-windows\Conexion_MySQL_PRACTICA1.Conexion_BaseDatos.resources
+C:\Users\acer\Downloads\conexion-bases-de-datos-equipo_naaa-main\conexion-bases-de-datos-equipo_naaa-main\Conexion_MySQL_PRACTICA1\obj\Debug\net8.0-windows\Conexion_MySQL_PRACTICA1.csproj.GenerateResource.cache
+C:\Users\acer\Downloads\conexion-bases-de-datos-equipo_naaa-main\conexion-bases-de-datos-equipo_naaa-main\Conexion_MySQL_PRACTICA1\obj\Debug\net8.0-windows\Conexion_MySQL_PRACTICA1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\acer\Downloads\conexion-bases-de-datos-equipo_naaa-main\conexion-bases-de-datos-equipo_naaa-main\Conexion_MySQL_PRACTICA1\obj\Debug\net8.0-windows\Conexion_MySQL_PRACTICA1.AssemblyInfoInputs.cache
+C:\Users\acer\Downloads\conexion-bases-de-datos-equipo_naaa-main\conexion-bases-de-datos-equipo_naaa-main\Conexion_MySQL_PRACTICA1\obj\Debug\net8.0-windows\Conexion_MySQL_PRACTICA1.AssemblyInfo.cs
+C:\Users\acer\Downloads\conexion-bases-de-datos-equipo_naaa-main\conexion-bases-de-datos-equipo_naaa-main\Conexion_MySQL_PRACTICA1\obj\Debug\net8.0-windows\Conexion_MySQL_PRACTICA1.csproj.CoreCompileInputs.cache
+C:\Users\acer\Downloads\conexion-bases-de-datos-equipo_naaa-main\conexion-bases-de-datos-equipo_naaa-main\Conexion_MySQL_PRACTICA1\obj\Debug\net8.0-windows\Conexion.F47A295B.Up2Date
+C:\Users\acer\Downloads\conexion-bases-de-datos-equipo_naaa-main\conexion-bases-de-datos-equipo_naaa-main\Conexion_MySQL_PRACTICA1\obj\Debug\net8.0-windows\Conexion_MySQL_PRACTICA1.dll
+C:\Users\acer\Downloads\conexion-bases-de-datos-equipo_naaa-main\conexion-bases-de-datos-equipo_naaa-main\Conexion_MySQL_PRACTICA1\obj\Debug\net8.0-windows\refint\Conexion_MySQL_PRACTICA1.dll
+C:\Users\acer\Downloads\conexion-bases-de-datos-equipo_naaa-main\conexion-bases-de-datos-equipo_naaa-main\Conexion_MySQL_PRACTICA1\obj\Debug\net8.0-windows\Conexion_MySQL_PRACTICA1.pdb
+C:\Users\acer\Downloads\conexion-bases-de-datos-equipo_naaa-main\conexion-bases-de-datos-equipo_naaa-main\Conexion_MySQL_PRACTICA1\obj\Debug\net8.0-windows\Conexion_MySQL_PRACTICA1.genruntimeconfig.cache
+C:\Users\acer\Downloads\conexion-bases-de-datos-equipo_naaa-main\conexion-bases-de-datos-equipo_naaa-main\Conexion_MySQL_PRACTICA1\obj\Debug\net8.0-windows\ref\Conexion_MySQL_PRACTICA1.dll
